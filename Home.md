@@ -42,6 +42,8 @@ postgres=# CREATE DATABASE calendardb;<br>
 postgres=# CREATE USER calendar WITH ENCRYPTED PASSWORD 'mypass';<br>
 postgres=# GRANT ALL PRIVILEGES ON DATABASE calendardb TO calendar;<br>
 <br>
+<B> Now the fun part, the actual calendar <B><br>
+<br>
 $ cd /var/www/html<br>
 $ sudo wget https://github.com/gcclinux/php-calendar/blob/main/calendar_dev-2020-11-30.tar<br>
 $ sudo tar xvf calendar_dev-2020-11-30.tar<br>
