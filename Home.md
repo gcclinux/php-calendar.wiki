@@ -24,7 +24,7 @@ $ sudo systemctl status mariadb<br>
 <B> QUICK PostgreSQL 12 on Ubuntu Example</B><br>
 $ sudo apt update<br>
 $ sudo apt install postgresql-12 postgresql-client-12 postgresql-client-common postgresql-common<br>
-$ sudo -i -u postgres psql<br>
+$ sudo /usr/pgsql-12/bin/postgresql-12-setup initdb <br>
 <br>
 <I>UPDATE - /etc/postgresql/12/main/pg_hba.conf</I><br>
 Add this at the end!<br>
@@ -38,6 +38,7 @@ listen_addresses = '*'<br>
 $ sudo systemctl restart postgresql<br>
 $ sudo systemctl status postgresql<br>
 <br>
+$ sudo -i -u postgres psql<br>
 postgres=# CREATE DATABASE calendardb;<br>
 postgres=# CREATE USER calendar WITH ENCRYPTED PASSWORD 'mypass';<br>
 postgres=# GRANT ALL PRIVILEGES ON DATABASE calendardb TO calendar;<br>
