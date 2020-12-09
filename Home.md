@@ -45,7 +45,7 @@ postgres=# GRANT ALL PRIVILEGES ON DATABASE calendardb TO calendar;<br>
 <B> Now the fun part, the actual calendar </B><br>
 <br>
 $ cd /var/www/html<br>
-$ sudo wget https://github.com/gcclinux/php-calendar/blob/main/php-calendar_latest.tar<br>
+$ sudo wget -qO php-calendar_latest.tar https://github.com/gcclinux/php-calendar/blob/main/php-calendar_latest.tar?raw=true<br>
 $ sudo tar xvf php-calendar_latest.tar<br>
 $ sudo chown -R www-data:www-data cal<br>
 <br>
