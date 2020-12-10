@@ -39,6 +39,7 @@ $ sudo systemctl restart postgresql<br>
 $ sudo systemctl status postgresql<br>
 <br>
 $ sudo -i -u postgres psql<br>
+postgres=# ALTER USER postgres with password 'new_pass'; <br>
 postgres=# CREATE DATABASE calendardb;<br>
 postgres=# CREATE USER calendar WITH ENCRYPTED PASSWORD 'mypass';<br>
 postgres=# GRANT ALL PRIVILEGES ON DATABASE calendardb TO calendar;<br>
